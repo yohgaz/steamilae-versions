@@ -1,11 +1,11 @@
 {
-  "version": "0.13.6",
-  "notes": "Page d’un contact repensée : deux colonnes, cartes plus denses, moins de place perdue.",
-  "pub_date": "2026-11-29T12:49:19Z",
+  "version": "0.14.0",
+  "notes": "Succès épinglés dans l’overlay : visibles dès le lancement du jeu, avec leurs conditions, leur compteur et un bloc déplaçable.",
+  "pub_date": "2026-11-29T17:51:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFg5Sk5LZ2hRZVlET1BOejhaekF1LzFZWTBhNHBSSnV3NlNwMC9zc1lmOUNCblBldndGQVp5Qm10azY0NGVyTlM2OVExMnV4UDd3U200Tzl3aFlRT1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2NTAyCWZpbGU6U3RlYW1pbGFlXzAuMTMuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy42CkNNcHhQbVViUmZOQjZLMjRrVGdXRWpiL2c2cUxrSE1sRjZUSWtKZVd3SVN2b29sdXBtOWY4VDl2d2ZJTWVtQmI2dWROVnliOTlWVXJHREhRMWtqZEN3PT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.6/Steamilae_0.13.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFh3cHV5UXhEWUZkSVA4TVZPM1JCK2NMRWk1Y1lmT1FsUnhYYWlwVHJTMmtMTStnZ2hpdm9LTVl6MVo1Slo0cTZFVjJmTzBxNGl4VklvbGpnKzVVVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0NjQ0CWZpbGU6U3RlYW1pbGFlXzAuMTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCklrOFY1TFVoc3NZUm5wNUViUlFNNGhQV3JUMUIyQkc5eE51aGtoOEpCTUF3M0pGNVgvZTBsQ3NoVlZzdnlZelhPbWJNWDJHV2k1eXh4ZG1HVFhibUNnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.14.0/Steamilae_0.14.0_x64-setup.exe"
     }
   }
 }
