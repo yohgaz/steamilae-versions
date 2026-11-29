@@ -1,11 +1,11 @@
 {
-  "version": "0.13.0",
-  "notes": "Boutique complète (recherche, rayons, page de jeu) et installation guidée d’ESO et de FFXIV, activables séparément.",
-  "pub_date": "2026-11-29T11:02:20Z",
+  "version": "0.13.1",
+  "notes": "Avis des joueurs sur les pages de jeu ; ESO et FFXIV éteints par défaut pour les nouveaux utilisateurs.",
+  "pub_date": "2026-11-29T11:18:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlsR0h4WTJuMWUwd1l1dEY4WlZNZWFSNXNUQzhLR2MwY3lSQzhWMkU3d3I3MnhBWEw1b3lLbjVLa2lYMjZXTmFOYzN2Q2JxT0RNUzNZWVBtL1kyTEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwMTE3CWZpbGU6U3RlYW1pbGFlXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCmdmQ3lZSkdDVWRENGlmNUhLTFM1UzBkRTMvWUZjdXlBS0REdW1vaXZNY2FpSE9xWFpUTjBScnB3VHVGeEVyRzZ5b2hiUEJGT0tsSmx3T3g3Z2JoUENBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.0/Steamilae_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFM0dStzU2lYSnp1TGd2RjFxcVIrcUhoa0FSUkdMTDcxTS8rcGVHMkd4R0xOWWI2QXBpMW5MRkZpOXozMmRhajAwU1c3RmNIcm1adFR3OHRrM3JUUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUxMDY3CWZpbGU6U3RlYW1pbGFlXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCjJKS1Jvd1kxTkFPTG0wdlNXSHo4VjhJeW9GbmRCWUg5YTBvMkRsU2xRemt5aEZZVnJKREI3YSt3Zkt4ODVYQXNqRHl3dEZjL0pkZUNZZ3pwaWdva0RBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.1/Steamilae_0.13.1_x64-setup.exe"
     }
   }
 }
