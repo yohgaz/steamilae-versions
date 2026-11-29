@@ -1,11 +1,11 @@
 {
-  "version": "0.13.4",
-  "notes": "Succès des amis : décompte lu par Steam quand leur page des succès n’est pas lisible, et succès rares d’un contact lus avec ta session.",
-  "pub_date": "2026-11-29T12:16:04Z",
+  "version": "0.13.5",
+  "notes": "Succès des amis à profil « amis seulement » : lecture avec la session du site de la communauté.",
+  "pub_date": "2026-11-29T12:34:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFVDdGFxWTVSeUVMYkFBRURHODg5VWlDSXZSdmE5bzBTS3VzUnNXQ1gwT1dvRGJQN1c2Q3FodCtxYU5FSXV1S21KbWtzaVNHZWJJeUxBYldqdHRNZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0NTM0CWZpbGU6U3RlYW1pbGFlXzAuMTMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy40ClJLak9Mai9rTWJoZlI3ZG0wd21KSEF4NzFOK2htRXV4NWRxRE9kM29VbitINzcydlRCb3ZwalpWaFlmWk5ZNkRJclFZZUE2N01VWDhnbmY4ekRxREFBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.4/Steamilae_0.13.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGZubE5NZXF6ekNzZjRkbjlkZ0tsZmUyVFUzdU0wMHJSNWtlaHdkTWg3NEZFOXMrZzNsVWNRQnYyZ3ptdUdHSUVnYTZhWTZXNjdEcFJWS0pqS2U1bmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU1NjM5CWZpbGU6U3RlYW1pbGFlXzAuMTMuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy41CmIwRXU3ZlhCRmlWYWJWOVd2VzFCVjE0MHhHNEFiZlhtMzN1TUFEaGdmVVpzYXNGdGx5aktCTkl6MGRaVzJ0WmNYL2J3Mkl4M01JOHNEbFdlMUtxaEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.5/Steamilae_0.13.5_x64-setup.exe"
     }
   }
 }
