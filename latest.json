@@ -1,11 +1,11 @@
 {
-  "version": "0.13.2",
-  "notes": "Les avis écrits par tes amis passent en premier dans les avis d’un jeu.",
-  "pub_date": "2026-11-29T11:26:13Z",
+  "version": "0.13.3",
+  "notes": "Correction des succès des amis (affichés à 0 par erreur) et de la lecture de leurs avis.",
+  "pub_date": "2026-11-29T11:38:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGRUVkEyYjh1ZzBHUi9KVW5RalgxM0o5WVdxRDN3Yk8rZE9NSW1vTW1GS3FjQVdPU1V2NWJBWnFGRGVTZmJwWEFPb0JpNFhLakh6Vmx3RXJ6MGw2aVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUxNTQ3CWZpbGU6U3RlYW1pbGFlXzAuMTMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4yClBKd2NwN2VOeVUyUEhUeXBkWVBCNmxKNm15QjFZd0dVR2RnNEtjTDQ0QTd1Y2JOTkNuRlpRbUtlM0lKWUFlK0tzM1BKNGJsOEFIbk5aakh0eUtSZ0NBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.2/Steamilae_0.13.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlvdGJRUy9WMDNmQUFMR3dacTgyTCtPTmhWQktaSFlUeWZqdnhGMVE5NUR3VkhrVU91VnZIUWxxUXR5MGlXL3lDMmtHclNFVEViR1BxLzVMQ2creFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyMzA3CWZpbGU6U3RlYW1pbGFlXzAuMTMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4zCks1M2E0SjQzSnZocFB3RnpWK2NDbnR1QmdqVXY5V2wzSlQ5NVpLdzlndUtza2xnTk0rQUsxeXBSZVNFT2Q5YmNFTkFqa0VhRjVwRUhTMitPcEFmTkJ3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.3/Steamilae_0.13.3_x64-setup.exe"
     }
   }
 }
