@@ -1,11 +1,11 @@
 {
-  "version": "0.12.0",
-  "notes": "Version partageable : les fonctions FFXIV et ESO se coupent (coupées d’office à l’installation), et le son des alertes est moins saccadé.",
-  "pub_date": "2026-11-29T10:37:54Z",
+  "version": "0.13.0",
+  "notes": "Boutique complète (recherche, rayons, page de jeu) et installation guidée d’ESO et de FFXIV, activables séparément.",
+  "pub_date": "2026-11-29T11:02:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFVtL2hBd21WSjQ0RjI0aFQxR0Y4SVdpRGhUWW9mUVJmOHJvNDIwcEZUNnY3QmhrcEM2eVc5Z0pPSWZwWlR1czdnclE3bG9HWFdFNzJLaHhlaGpXMmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ4NjUzCWZpbGU6U3RlYW1pbGFlXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCi9YcERGODd4MXF6YWNnVTBsRkk1eDRldFBSRGpaZXh5b3dLQk9LenR5emRJZnVrZGprVnFISkxYNGJaSElxN2NrcFNXek13c1ZGb1lKWkZXM0I1UURRPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.12.0/Steamilae_0.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlsR0h4WTJuMWUwd1l1dEY4WlZNZWFSNXNUQzhLR2MwY3lSQzhWMkU3d3I3MnhBWEw1b3lLbjVLa2lYMjZXTmFOYzN2Q2JxT0RNUzNZWVBtL1kyTEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwMTE3CWZpbGU6U3RlYW1pbGFlXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCmdmQ3lZSkdDVWRENGlmNUhLTFM1UzBkRTMvWUZjdXlBS0REdW1vaXZNY2FpSE9xWFpUTjBScnB3VHVGeEVyRzZ5b2hiUEJGT0tsSmx3T3g3Z2JoUENBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.13.0/Steamilae_0.13.0_x64-setup.exe"
     }
   }
 }
