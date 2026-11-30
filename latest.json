@@ -1,11 +1,11 @@
 {
-  "version": "0.18.0",
-  "notes": "Une fiche par jeu, trophées GOG, Xbox et PlayStation en direct, lanceurs refermés après la partie et nouveau menu près de l'horloge.",
-  "pub_date": "2026-11-30T17:26:41Z",
+  "version": "0.18.1",
+  "notes": "Succès GOG corrigés et derniers succès affichés même anciens.",
+  "pub_date": "2026-11-30T17:49:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFR1NDAzSGJHNHNvdTFpYTV1ellYMk91TTA1cHkrZlFENWdmR0lJVnV5RFFMeGtsTlc0dUtjZVRBTVN3UnR0dm5Uc3JCa2s5Q3hnaXZjWUZrdmd0MGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU5NTYzCWZpbGU6U3RlYW1pbGFlXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wClZzYVhWcmtsaU8zQjk1eUVNaVBmZ3Z5N1A0Q1d3VExaUk1kc210SmRJdk0vN3l0WXpOcElveU9HTGJQTW9HK0Vyc3dEY2NUQjZ4WktaZ2RnNmYxU0NBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.18.0/Steamilae_0.18.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFRHbmtNKzRzS2czSVZvOUpETlNvdlBhMlFIYzlWZmlocDgvSjgxU29mS0tHWFNqbGFRV01YeEZleUpFQmdlMitXejErZW9telZydXUxWkJ0cDJzRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwOTIzCWZpbGU6U3RlYW1pbGFlXzAuMTguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4xCnZYU2hBa005Tk5tVFdWcVVzY3FzVEFDMUY0OU8wV09CWlF2QzJKSUpPZFR5ekRWaWc1NFc5QUxPa3Z4aUNhZGNDRlVqN2c2T29QNnVob2VnakR4TUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.18.1/Steamilae_0.18.1_x64-setup.exe"
     }
   }
 }
