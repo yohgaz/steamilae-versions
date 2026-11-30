@@ -1,11 +1,11 @@
 {
-  "version": "0.19.0",
-  "notes": "Range tes jeux : À faire, En cours, Terminé ou Abandonné, avec filtre et listes dans la bibliothèque.",
-  "pub_date": "2026-11-30T20:49:44Z",
+  "version": "0.20.0",
+  "notes": "Note tes jeux, crée tes collections et filtre ta bibliothèque par genre.",
+  "pub_date": "2026-11-30T21:21:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFhvRmsvRFY2YjNaYk5OUU96MHVWM3E3elJ2MTlpVTM2aUpYMnVabHAzRU9XcG5aMGRldHB6T1NNYk9XdGxzRXJIMXBwa09iVVoxZm1hTSs1YTBNRmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcxNzYzCWZpbGU6U3RlYW1pbGFlXzAuMTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4wCjZad1NHdFVTazFFS0QxMTBtVzRPMlVlTUQyemZNeWpxY1pwc1JxUUx4ZktrbHVoZ29YNXI5a1NTb1Uvem9wdWlQcmhvV05taWhTOHFkbFEzWDFSQkJnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.19.0/Steamilae_0.19.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlvdEw4bkxSTTUvTU53UlVkUEZDM3lGZ0lmZlYyalJzaXJ1eC8zZkJ0SkRJVlF0dlljUG81cTUxd1kxOHJRUDA3N0F3QkE4MlNwbnpWRHlJY2FSdEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDczNjQwCWZpbGU6U3RlYW1pbGFlXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCjYyUERZa2drOCtTWU9qclA1UWIzN28wMDZMUVVPZmt0Z0hpMzh0dGcrdEc0NUgvYUtQZHF3U1ZVSXZLdmtMdzEwVUlkV2lFNkZrc3hHT2VteUhIVUNBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.20.0/Steamilae_0.20.0_x64-setup.exe"
     }
   }
 }
