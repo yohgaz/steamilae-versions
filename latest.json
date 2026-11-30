@@ -1,11 +1,11 @@
 {
-  "version": "0.21.0",
-  "notes": "L’overlay fonctionne aussi pendant FINAL FANTASY XIV, et les explications des comptes sont éclaircies.",
-  "pub_date": "2026-11-30T21:43:51Z",
+  "version": "0.21.1",
+  "notes": "Overlay allégé : l’onglet Journal et la page « Mes outils » sont retirés.",
+  "pub_date": "2026-11-30T21:54:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGFISzMzM1ptTXl6UEdWeHJ2UDByTjZRTUh6aHZFTFNWSmRYV0R3MTVLNjYzK3VNRDVtdC8wQjNWcUZBbmJKcStJcktTWFNjd1RidXljcGRuLy9IWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc1MDAyCWZpbGU6U3RlYW1pbGFlXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCnVvc1pPTG4xdEhwVGtzNVJMMk1ZalV5NHE1azg4TkpldW5KMzFYSURGMlk3SUpHbkwyMW5lZ05PcmZpTm4rM1FkQlpES1U2cFhoVzNKZ1l2d29OY0FBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.21.0/Steamilae_0.21.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFZnZnIrZWx2SUZPYXg2RHJyQXhlTkY1SkhBSHBUc2xQVUVFSTB3WElFVllSdE56ODZLZnJhd0NJdFQxU0xJMXJ6djJSWDJIVzEvdlNPS04yWlAzTHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc1NjY3CWZpbGU6U3RlYW1pbGFlXzAuMjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4xCklDbHVESjlBNWtEZWZTVUxxTldBcHZqTk4waUJ6U3krU3J3eHNYVTBKK3ovR0F4VmtmVUtnL3o5YUI0TW14Y0ZBZVlJK1d4VW55ME1sR25wS2hBVUNnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.21.1/Steamilae_0.21.1_x64-setup.exe"
     }
   }
 }
