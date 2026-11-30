@@ -1,11 +1,11 @@
 {
-  "version": "0.17.0",
-  "notes": "Affichage sur tout l’écran, temps pour finir chaque jeu (IGDB) et note Metacritic.",
-  "pub_date": "2026-11-30T16:54:31Z",
+  "version": "0.18.0",
+  "notes": "Une fiche par jeu, trophées GOG, Xbox et PlayStation en direct, lanceurs refermés après la partie et nouveau menu près de l'horloge.",
+  "pub_date": "2026-11-30T17:26:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFZhWGVaNldNWThGVGFEWWRCWmx0RTBtSndLd3lTTkRZUHdPdU5JQ0hPR2IvTWI3aE9FaXJRZ3lxOHVUYW1NUVBpNUtwQ2hNSlJKY0w3V21NTWdaMWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU3NjM1CWZpbGU6U3RlYW1pbGFlXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wCmxXU2pOdXNFQW16cXcxcDMwNVJBeUd5Z2RzbFR6N2lVamxKMUVmNUMrbllySElwQmRSU3drZ1dqQnZqUEZPcTYySzdmTWhTVWdtVTJtZEFySkVPSURnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.17.0/Steamilae_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFR1NDAzSGJHNHNvdTFpYTV1ellYMk91TTA1cHkrZlFENWdmR0lJVnV5RFFMeGtsTlc0dUtjZVRBTVN3UnR0dm5Uc3JCa2s5Q3hnaXZjWUZrdmd0MGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU5NTYzCWZpbGU6U3RlYW1pbGFlXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wClZzYVhWcmtsaU8zQjk1eUVNaVBmZ3Z5N1A0Q1d3VExaUk1kc210SmRJdk0vN3l0WXpOcElveU9HTGJQTW9HK0Vyc3dEY2NUQjZ4WktaZ2RnNmYxU0NBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.18.0/Steamilae_0.18.0_x64-setup.exe"
     }
   }
 }
