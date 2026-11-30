@@ -1,11 +1,11 @@
 {
-  "version": "0.18.1",
-  "notes": "Succès GOG corrigés et derniers succès affichés même anciens.",
-  "pub_date": "2026-11-30T17:49:18Z",
+  "version": "0.18.2",
+  "notes": "Succès GOG : tes déblocages réapparaissent (Cyberpunk 2077 compris).",
+  "pub_date": "2026-11-30T19:23:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFRHbmtNKzRzS2czSVZvOUpETlNvdlBhMlFIYzlWZmlocDgvSjgxU29mS0tHWFNqbGFRV01YeEZleUpFQmdlMitXejErZW9telZydXUxWkJ0cDJzRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwOTIzCWZpbGU6U3RlYW1pbGFlXzAuMTguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4xCnZYU2hBa005Tk5tVFdWcVVzY3FzVEFDMUY0OU8wV09CWlF2QzJKSUpPZFR5ekRWaWc1NFc5QUxPa3Z4aUNhZGNDRlVqN2c2T29QNnVob2VnakR4TUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.18.1/Steamilae_0.18.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFQ5M3VldFV5SWI5eUtJam5ZWGdWTSs5U3VUQnVtR09rczhVdFk1Z1RtaUl2K1N3T1NTcUw2em1wMXQwdDRsYWsxUS9rd3VUbWI5UHJVcnBHN0JTTVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY2NTc2CWZpbGU6U3RlYW1pbGFlXzAuMTguMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4yCngyZEd4T1pGMittdU51dUIwcFFyR3JHZUtoQUZyNThXQURpazNud0FzUktTRUlUb1ZOcFFLSk1pWThlcDhoc056Q0oxck5sSlVLQnloZ2dNNGRCYUFBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.18.2/Steamilae_0.18.2_x64-setup.exe"
     }
   }
 }
