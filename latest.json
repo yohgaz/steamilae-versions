@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
-  "notes": "Succès épinglés dans l’overlay : visibles dès le lancement du jeu, avec leurs conditions, leur compteur et un bloc déplaçable.",
-  "pub_date": "2026-11-29T17:51:15Z",
+  "version": "0.14.1",
+  "notes": "Corrige une fermeture inattendue de Steamilaé ; application plus légère pendant les parties, pages plus rapides, réglages et temps de jeu mieux protégés.",
+  "pub_date": "2026-11-30T15:44:47Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFh3cHV5UXhEWUZkSVA4TVZPM1JCK2NMRWk1Y1lmT1FsUnhYYWlwVHJTMmtMTStnZ2hpdm9LTVl6MVo1Slo0cTZFVjJmTzBxNGl4VklvbGpnKzVVVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0NjQ0CWZpbGU6U3RlYW1pbGFlXzAuMTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCklrOFY1TFVoc3NZUm5wNUViUlFNNGhQV3JUMUIyQkc5eE51aGtoOEpCTUF3M0pGNVgvZTBsQ3NoVlZzdnlZelhPbWJNWDJHV2k1eXh4ZG1HVFhibUNnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.14.0/Steamilae_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFpqVlVUMGx6M0xCWWc1UW5PVndRTlJUaSs2ZFVheEVLUmh0S242RnRFNG8rcFJPV1BLSllISnp5R21EWXFaN1hxOUNERXVLZmZzSFRkWFdPd1RmdEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUzNDQ5CWZpbGU6U3RlYW1pbGFlXzAuMTQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4xCnprWGdoU1o3YzVzbm1VS3JEbHdRZ3lLZEhUM3R0TkNCbTdOQUxWeGc2MHR3UjJTVHhWYzFteFFlaWN2bGdKaDBZQWNHVkJ3cC85TUdSSUFSamRQckNnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.14.1/Steamilae_0.14.1_x64-setup.exe"
     }
   }
 }
