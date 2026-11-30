@@ -1,11 +1,11 @@
 {
-  "version": "0.20.0",
-  "notes": "Note tes jeux, crée tes collections et filtre ta bibliothèque par genre.",
-  "pub_date": "2026-11-30T21:21:08Z",
+  "version": "0.21.0",
+  "notes": "L’overlay fonctionne aussi pendant FINAL FANTASY XIV, et les explications des comptes sont éclaircies.",
+  "pub_date": "2026-11-30T21:43:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlvdEw4bkxSTTUvTU53UlVkUEZDM3lGZ0lmZlYyalJzaXJ1eC8zZkJ0SkRJVlF0dlljUG81cTUxd1kxOHJRUDA3N0F3QkE4MlNwbnpWRHlJY2FSdEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDczNjQwCWZpbGU6U3RlYW1pbGFlXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCjYyUERZa2drOCtTWU9qclA1UWIzN28wMDZMUVVPZmt0Z0hpMzh0dGcrdEc0NUgvYUtQZHF3U1ZVSXZLdmtMdzEwVUlkV2lFNkZrc3hHT2VteUhIVUNBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.20.0/Steamilae_0.20.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGFISzMzM1ptTXl6UEdWeHJ2UDByTjZRTUh6aHZFTFNWSmRYV0R3MTVLNjYzK3VNRDVtdC8wQjNWcUZBbmJKcStJcktTWFNjd1RidXljcGRuLy9IWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc1MDAyCWZpbGU6U3RlYW1pbGFlXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCnVvc1pPTG4xdEhwVGtzNVJMMk1ZalV5NHE1azg4TkpldW5KMzFYSURGMlk3SUpHbkwyMW5lZ05PcmZpTm4rM1FkQlpES1U2cFhoVzNKZ1l2d29OY0FBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.21.0/Steamilae_0.21.0_x64-setup.exe"
     }
   }
 }
