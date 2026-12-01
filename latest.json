@@ -1,11 +1,11 @@
 {
-  "version": "0.23.0",
-  "notes": "Moins de blocs à moitié vides (boutique, fiches, Communauté…) et paramètres de nouveau au centre.",
-  "pub_date": "2026-12-01T08:45:06Z",
+  "version": "0.23.1",
+  "notes": "Les contenus de la boutique ont leur jaquette, et les barres de recherche ne s’étirent plus.",
+  "pub_date": "2026-12-01T09:01:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGVqenJoa2VBclRSNDhTWHl3YjRIQ0RpQ3Y0cDFMWGl6MHZ0VzVLUWNkRHFzWjFjS0RjWEJCZzFiSXR4dndPekZMY0NISU5IdGg1MERVOFVFR0VjbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE0NjczCWZpbGU6U3RlYW1pbGFlXzAuMjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4wCmJoVSt5UUkrU1ljN0xQZ1BjU2Y5ZVZaY3dhdDlJakRyZHBNUE5BL01MR0JqK3NuNFMzbVROZ2J5MHJZcTJ4MlN0eTdlaExHWmFmbEh6WmR5NFk1NUJnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.0/Steamilae_0.23.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGY3WkY3M21va3JJOGdFTG42K1c3VzV0VTZGdUxIeSs2MUxQcWlDZGYvMHBIaUJMZHBFbWpiZ2lCcmVTNmxjQVk5dllFMmdxazJzWUFaM3dpNktPdWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE1NjUxCWZpbGU6U3RlYW1pbGFlXzAuMjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4xCmc5eFZyYzVvZ1ZZRnNHN2FZZjFrbTV1TjNnZGpsMGhXTnJaNldJbmUxV3RuRi9QRSs3eEszNEdMc2diWTgyb3YrK1E1N1ZuOXJZWXN0am9zTlFSVEFBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.1/Steamilae_0.23.1_x64-setup.exe"
     }
   }
 }
