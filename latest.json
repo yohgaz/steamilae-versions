@@ -1,11 +1,11 @@
 {
-  "version": "0.22.0",
-  "notes": "ESO : les catégories de succès portent leurs icônes du jeu (mets à jour l’addon depuis la page du jeu).",
-  "pub_date": "2026-11-30T22:30:01Z",
+  "version": "0.23.0",
+  "notes": "Moins de blocs à moitié vides (boutique, fiches, Communauté…) et paramètres de nouveau au centre.",
+  "pub_date": "2026-12-01T08:45:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFNQNG8yWFRaNHdwcFZ6VUhXNXdIRmhVNnVHci9ncW56ak1rVnQwb3ZWamg2K1ZZcFZwM0liaXBZd1lyK2x2OGdYeElSWUd5NjVCVmlxMkRQYXVLZkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc3NzY0CWZpbGU6U3RlYW1pbGFlXzAuMjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMi4wCmhRdW5MbUlhRHp1MjdsZjI0b0I3SWFXd2c2enNhclNyeVM1YTR0TTFWS1BYeUlFSC9qeWV4THFxbEFYelpZKy82NENnTjhxUlVXNU5BdEFwcHJKTEJnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.22.0/Steamilae_0.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGVqenJoa2VBclRSNDhTWHl3YjRIQ0RpQ3Y0cDFMWGl6MHZ0VzVLUWNkRHFzWjFjS0RjWEJCZzFiSXR4dndPekZMY0NISU5IdGg1MERVOFVFR0VjbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE0NjczCWZpbGU6U3RlYW1pbGFlXzAuMjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4wCmJoVSt5UUkrU1ljN0xQZ1BjU2Y5ZVZaY3dhdDlJakRyZHBNUE5BL01MR0JqK3NuNFMzbVROZ2J5MHJZcTJ4MlN0eTdlaExHWmFmbEh6WmR5NFk1NUJnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.0/Steamilae_0.23.0_x64-setup.exe"
     }
   }
 }
