@@ -1,11 +1,11 @@
 {
-  "version": "0.23.1",
-  "notes": "Les contenus de la boutique ont leur jaquette, et les barres de recherche ne s’étirent plus.",
-  "pub_date": "2026-12-01T09:01:21Z",
+  "version": "0.23.2",
+  "notes": "Captures d’écran nettes, et début du jingle des succès moins haché.",
+  "pub_date": "2026-12-01T10:36:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGY3WkY3M21va3JJOGdFTG42K1c3VzV0VTZGdUxIeSs2MUxQcWlDZGYvMHBIaUJMZHBFbWpiZ2lCcmVTNmxjQVk5dllFMmdxazJzWUFaM3dpNktPdWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE1NjUxCWZpbGU6U3RlYW1pbGFlXzAuMjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4xCmc5eFZyYzVvZ1ZZRnNHN2FZZjFrbTV1TjNnZGpsMGhXTnJaNldJbmUxV3RuRi9QRSs3eEszNEdMc2diWTgyb3YrK1E1N1ZuOXJZWXN0am9zTlFSVEFBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.1/Steamilae_0.23.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGQvUDIxZTl1ajFsMDUxd2VqdTRyRkhlb0hUTFFxYnRRSnF1TUxrbUl5RGFENUxBYUl2OXVxaWVhclQ5cUpWeDcwWmhRay9tT3RGVU9yZ3hCOUdzaFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIxMzMwCWZpbGU6U3RlYW1pbGFlXzAuMjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4yCjRlR3dtL2FyS2FJck5XK1lMTmpLc3BnQjB3a1ErQ1o4VTlDejhaVEo4MEVVNFg2UGVGTXVobHJ4U1lIdWhWUUxkSTBKVE1IYTRjcjlxR3V4a2dEL0JBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.2/Steamilae_0.23.2_x64-setup.exe"
     }
   }
 }
