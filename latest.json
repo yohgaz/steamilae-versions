@@ -1,11 +1,11 @@
 {
-  "version": "0.23.3",
-  "notes": "Les versions Switch, PlayStation ou Xbox d’un jeu rejoignent sa fiche.",
-  "pub_date": "2026-12-07T18:41:04Z",
+  "version": "0.23.4",
+  "notes": "Les jeux Xbox installés dans un dossier choisi dans l’application Xbox sont reconnus.",
+  "pub_date": "2026-12-07T18:52:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFFwRmF5aDgwVG1CT2F5aHFqNUZLZlFybnhRQnNLS1h5aVhTTjhvcmFTd0NTTlVRTkUrd2pFM0dpN09DdGFhWm5oMlgxdWcyeUU1b2h2NXdyZWYvNVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4ODMyCWZpbGU6U3RlYW1pbGFlXzAuMjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4zCkZlUTRrT3FhTCt3NUhsY250U1B6OFY0SkhXRXpDK21PcmovRUhvbHBkOVF3LzFiR0N6NTdQWW5kZzBwelNhdWhMOWVoMk5LUDR4cnI0QUtlaDBKZUFnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.3/Steamilae_0.23.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGVXa1NZUDVVV09rc20vdGgxeWsrYktyK3RhVWYvcERlOXZLRmZyZlR5RG9mZUJOd1VMS21va3hoNlFMVGlmaTVBaVRhVmtraklEOWw4S1NlbTlITndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5NTAxCWZpbGU6U3RlYW1pbGFlXzAuMjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy40CkR5K0YyU284WkZXVUNXWlFHL0lCKy80Yi93WGxMbG5kUW43QjBxTGVrTHRkS2F4WS9zZENSTWFTUjVPWmtXaFU3eGxZK3lXa212c0NnTUtlbjhDdEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.4/Steamilae_0.23.4_x64-setup.exe"
     }
   }
 }
