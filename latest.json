@@ -1,11 +1,11 @@
 {
-  "version": "0.23.4",
-  "notes": "Les jeux Xbox installés dans un dossier choisi dans l’application Xbox sont reconnus.",
-  "pub_date": "2026-12-07T18:52:11Z",
+  "version": "0.24.0",
+  "notes": "Un onglet « Stream » (coupé par défaut) dans l’overlay pour préparer les succès à chasser.",
+  "pub_date": "2026-12-14T17:39:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGVXa1NZUDVVV09rc20vdGgxeWsrYktyK3RhVWYvcERlOXZLRmZyZlR5RG9mZUJOd1VMS21va3hoNlFMVGlmaTVBaVRhVmtraklEOWw4S1NlbTlITndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY5NTAxCWZpbGU6U3RlYW1pbGFlXzAuMjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy40CkR5K0YyU284WkZXVUNXWlFHL0lCKy80Yi93WGxMbG5kUW43QjBxTGVrTHRkS2F4WS9zZENSTWFTUjVPWmtXaFU3eGxZK3lXa212c0NnTUtlbjhDdEJ3PT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.23.4/Steamilae_0.23.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFFxUmJFalp6dFUzRlZzQldhZVJaOVByY25uSW1CYU1CaFRpMWZHWUkyYmp4YU1DZC82WTJ6aDIwTFRsSFJaR3ZVcmtYaDRrNHo5SC9zOVYzUCsvUmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY5OTYzCWZpbGU6U3RlYW1pbGFlXzAuMjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4wCk9SZ1NUdTFBZmhjamxRdlBxTDF4cHdBWVdTRlIxSUF0bTBBVytXc0RxMkdHdWJSY0RMODZsd3dXK3AzcnYzbXg4SHczQ0tKNTl6R3VpTXg2OVN3dkFBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.0/Steamilae_0.24.0_x64-setup.exe"
     }
   }
 }
