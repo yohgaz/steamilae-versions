@@ -1,11 +1,11 @@
 {
-  "version": "0.24.1",
-  "notes": "Les succès ajoutés par une mise à jour gratuite ne cachent plus un jeu de base terminé, et les fiches montrent chaque ensemble de succès.",
-  "pub_date": "2026-12-16T19:43:28Z",
+  "version": "0.24.2",
+  "notes": "Les DLC que tu n’as pas ne comptent plus dans tes succès, et les jeux à ensembles sont reconnus tout seuls.",
+  "pub_date": "2026-12-16T20:42:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFhNMXlBOGZvUDNyVURIb01Qb1F1c3g4dTRuTkRwMVQxbWc1K1YxN21leENVS0lXZnZFWTRmUXhjQ2Y0aGFwcW9qQmtoNXZXalJ5VDd1aUt5cGJad0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUwMTY3CWZpbGU6U3RlYW1pbGFlXzAuMjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xCmJ1cGxSOG5RRU9RWWZSSXRmKysrZ0hqckxpMFdvSjNHSEVIQTNFdU1yWVU2RTZLUVQ0VldwZHVjZFlESU9DaUJaU0pBWTRQNXFGWFkwQ0t0cHZhVERnPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.1/Steamilae_0.24.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFJJcHZxTnVYWnZMVDlWWjhtS0U2R2E5cFhuTS9GZnRjaHdKcWdXb29sNUh2TWF0LzduczEzdDdILzdkdi90aXZiQU5zeUcrek1FaGdMQ1RTSXJtbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUzNzc2CWZpbGU6U3RlYW1pbGFlXzAuMjQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yCmJjUkZyWlA5Ujh6ajdCL2xWZ01lRkVWRE45TGFsK201T2FDcTJWNW55WlBvN2JWbVk5dWRZZWRVamF4TnRYQUxHWkYxNEJaQmNwakErd1hzZ2IrWkRBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.2/Steamilae_0.24.2_x64-setup.exe"
     }
   }
 }
