@@ -1,11 +1,11 @@
 {
-  "version": "0.24.0",
-  "notes": "Un onglet « Stream » (coupé par défaut) dans l’overlay pour préparer les succès à chasser.",
-  "pub_date": "2026-12-14T17:39:52Z",
+  "version": "0.24.1",
+  "notes": "Les succès ajoutés par une mise à jour gratuite ne cachent plus un jeu de base terminé, et les fiches montrent chaque ensemble de succès.",
+  "pub_date": "2026-12-16T19:43:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFFxUmJFalp6dFUzRlZzQldhZVJaOVByY25uSW1CYU1CaFRpMWZHWUkyYmp4YU1DZC82WTJ6aDIwTFRsSFJaR3ZVcmtYaDRrNHo5SC9zOVYzUCsvUmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY5OTYzCWZpbGU6U3RlYW1pbGFlXzAuMjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4wCk9SZ1NUdTFBZmhjamxRdlBxTDF4cHdBWVdTRlIxSUF0bTBBVytXc0RxMkdHdWJSY0RMODZsd3dXK3AzcnYzbXg4SHczQ0tKNTl6R3VpTXg2OVN3dkFBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.0/Steamilae_0.24.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFhNMXlBOGZvUDNyVURIb01Qb1F1c3g4dTRuTkRwMVQxbWc1K1YxN21leENVS0lXZnZFWTRmUXhjQ2Y0aGFwcW9qQmtoNXZXalJ5VDd1aUt5cGJad0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUwMTY3CWZpbGU6U3RlYW1pbGFlXzAuMjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4xCmJ1cGxSOG5RRU9RWWZSSXRmKysrZ0hqckxpMFdvSjNHSEVIQTNFdU1yWVU2RTZLUVQ0VldwZHVjZFlESU9DaUJaU0pBWTRQNXFGWFkwQ0t0cHZhVERnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.1/Steamilae_0.24.1_x64-setup.exe"
     }
   }
 }
