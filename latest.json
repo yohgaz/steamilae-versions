@@ -1,11 +1,11 @@
 {
-  "version": "0.24.2",
-  "notes": "Les DLC que tu n’as pas ne comptent plus dans tes succès, et les jeux à ensembles sont reconnus tout seuls.",
-  "pub_date": "2026-12-16T20:42:58Z",
+  "version": "0.24.3",
+  "notes": "Les alertes de succès maison ne concernent plus que Steam, et les jeux Xbox montrent d’abord ce qui manque pour le succès mythique.",
+  "pub_date": "2026-12-17T14:46:56Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFJJcHZxTnVYWnZMVDlWWjhtS0U2R2E5cFhuTS9GZnRjaHdKcWdXb29sNUh2TWF0LzduczEzdDdILzdkdi90aXZiQU5zeUcrek1FaGdMQ1RTSXJtbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUzNzc2CWZpbGU6U3RlYW1pbGFlXzAuMjQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4yCmJjUkZyWlA5Ujh6ajdCL2xWZ01lRkVWRE45TGFsK201T2FDcTJWNW55WlBvN2JWbVk5dWRZZWRVamF4TnRYQUxHWkYxNEJaQmNwakErd1hzZ2IrWkRBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.2/Steamilae_0.24.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGM5eFBML05zWksrN3JFdVk0TzMwM05rVDVaaUUrcFhiS3RvRXFMOXVLVUFrK1lHNFpMSmRJUnZoSWhLR3Nyd0NZVmNZZ0pxLytwTTRld2d2TFlvY0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE4ODE1CWZpbGU6U3RlYW1pbGFlXzAuMjQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4zCkNjbHdTem5uWHo2Tk53c0t2ZmZIaktIVHl1NEhRYjJrdldzdFo2UTNzb0NabVowL0NYUHRBRHJwYnJLY0ZiYldTT2lxT0F4TkM1VWJIUHRxcE1IeERBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.3/Steamilae_0.24.3_x64-setup.exe"
     }
   }
 }
