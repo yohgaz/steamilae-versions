@@ -1,11 +1,11 @@
 {
-  "version": "0.24.3",
-  "notes": "Les alertes de succès maison ne concernent plus que Steam, et les jeux Xbox montrent d’abord ce qui manque pour le succès mythique.",
-  "pub_date": "2026-12-17T14:46:56Z",
+  "version": "0.25.0",
+  "notes": "Le Navigateur de l’overlay garde des pages pour chaque jeu (guide, carte, suivi de succès…) et accepte les adresses de ton PC comme 127.0.0.1:3000.",
+  "pub_date": "2026-12-17T17:42:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGM5eFBML05zWksrN3JFdVk0TzMwM05rVDVaaUUrcFhiS3RvRXFMOXVLVUFrK1lHNFpMSmRJUnZoSWhLR3Nyd0NZVmNZZ0pxLytwTTRld2d2TFlvY0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE4ODE1CWZpbGU6U3RlYW1pbGFlXzAuMjQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4zCkNjbHdTem5uWHo2Tk53c0t2ZmZIaktIVHl1NEhRYjJrdldzdFo2UTNzb0NabVowL0NYUHRBRHJwYnJLY0ZiYldTT2lxT0F4TkM1VWJIUHRxcE1IeERBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.24.3/Steamilae_0.24.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlzTDc0cm1JaVlLSlVJblNGK1g4NmtqTmhFWHJINjQyOUUxT0ZMcGhYWnVoT3k5ZGcrYkhwdVZ6TjhNcWhva2dmaW12dVR3V1BZaXo0WG1tWWxtQlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5MzcyCWZpbGU6U3RlYW1pbGFlXzAuMjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4wCnpFQ3VSTjg1K1pYSklpRHM3N1htU1lacDZsR1o5VW4zYmNZbWFuQXgvVmVaSkFzWmtYT2RzamlucEI0ZXVONGVyOEFyVFFsUVRLNFk1K21VMk5rQkNBPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.25.0/Steamilae_0.25.0_x64-setup.exe"
     }
   }
 }
