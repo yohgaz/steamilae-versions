@@ -1,11 +1,11 @@
 {
-  "version": "0.25.2",
-  "notes": "Xbox : relier son compte Microsoft ne s’arrête plus sur « The code has expired ».",
-  "pub_date": "2026-12-26T22:19:45Z",
+  "version": "0.25.3",
+  "notes": "Les add-on Xbox installés (comme ceux de Vampire Survivors) n’apparaissent plus comme des jeux.",
+  "pub_date": "2026-12-26T22:25:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFdldFVFVlNyT1pMWUZvdGZrcCtUamhEQ1lpbUV3b2VKcENzeUN1OHgvelRSRHB0aGlVUEN6ZHlia2ErbjdjeWIwVXVHOGkveVhOTHZlTW9CVUpEQ0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIzNTgzCWZpbGU6U3RlYW1pbGFlXzAuMjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4yCjMxMlgyR04raXE3SmdQdlVtWWJYb1ZHcWhVQXFmLzJXdHRlVDg1L0s5c0oyMnNrRTBGcFlvQ21hSGZnN01FRXFKbklnNjhDOEt1bmx1SExma3JHTENBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.25.2/Steamilae_0.25.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFRENEk3Z1JJc3lRV2hmWUtnejQ0cElDdURGYTRacUpWTmg3VDAvUml1S3JKUVBCWlJDRGQvU2ljcER2SURub2I3TjMyS09oakdsVDhHYXZSV1JmRndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIzOTI3CWZpbGU6U3RlYW1pbGFlXzAuMjUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4zCmVBNm1Bdmt1R2VGN3Z5VWNtVEdGTGg0Q0JCRkQxN1ZiZ1pFMjNmdStUakxQYjI1S0ZZbjNwQ3JMRWhxbUlmV295TG5GTDhqWm5nd04zaEttTngrL0RnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.25.3/Steamilae_0.25.3_x64-setup.exe"
     }
   }
 }
