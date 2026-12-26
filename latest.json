@@ -1,11 +1,11 @@
 {
-  "version": "0.25.5",
-  "notes": "Xbox passe en premier (sauf ESO et FFXIV) : fiche ouverte, onglets et filtres. « Jouer » lance la version installée.",
-  "pub_date": "2026-12-26T22:36:22Z",
+  "version": "0.26.0",
+  "notes": "Xbox : pourcentage au Gamerscore (extensions entamées seulement), jeux lus chez Microsoft, et « Actualiser » ne relit que sa plateforme.",
+  "pub_date": "2026-12-26T22:58:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFhBeWN4SkZiaXhtc3A2U0U0Vjh5SFhGZlBjTmlyY0lNaDEvM2MvMzlWWCtkRzZxQlYrWWJHWDRkU1lGb3pRYmhVc1lWRk53Tnd1VGxCLzRSdGx6ZVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI0NTgwCWZpbGU6U3RlYW1pbGFlXzAuMjUuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS41CmlIYm85THJzY1NrN3J3UCtuWGdHdENXSE13V1hQNVpSa2dpY2szaFJkbUtaNXVFbzk0MmsyMFBRQWVyZW9PZUMzNlFQalZkOENNQjRhM3J6VmpDZkJ3PT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.25.5/Steamilae_0.25.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlyZU9LenpZcXJWVmZFN2tXdFB2Y0dKdm54RUJVNFpUR3hRbndBVEtoQUJRY0Exb0xsS09mQ2d4WVBGVG5mV0NucE8rd0JYUXNxTTNhZG1YY2FaeWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI1OTI3CWZpbGU6U3RlYW1pbGFlXzAuMjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4wCnBObkJ1ZlY3S1lXanZNSmFkUUtVSFBORnRhdzRLRm1lb1lSWXJHaHpMVW9ScXlTdHd5bVBHMGJtMFBJMWQwUm53cUZkcGRMMWJUeit5WnVtQmRMMUF3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.26.0/Steamilae_0.26.0_x64-setup.exe"
     }
   }
 }
