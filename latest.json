@@ -1,11 +1,11 @@
 {
-  "version": "0.25.0",
-  "notes": "Le Navigateur de l’overlay garde des pages pour chaque jeu (guide, carte, suivi de succès…) et accepte les adresses de ton PC comme 127.0.0.1:3000.",
-  "pub_date": "2026-12-17T17:42:53Z",
+  "version": "0.25.1",
+  "notes": "Xbox : le succès mythique est reconnu, le jeu s’affiche comme fait même s’il reste des add-on.",
+  "pub_date": "2026-12-26T22:04:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlzTDc0cm1JaVlLSlVJblNGK1g4NmtqTmhFWHJINjQyOUUxT0ZMcGhYWnVoT3k5ZGcrYkhwdVZ6TjhNcWhva2dmaW12dVR3V1BZaXo0WG1tWWxtQlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5MzcyCWZpbGU6U3RlYW1pbGFlXzAuMjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4wCnpFQ3VSTjg1K1pYSklpRHM3N1htU1lacDZsR1o5VW4zYmNZbWFuQXgvVmVaSkFzWmtYT2RzamlucEI0ZXVONGVyOEFyVFFsUVRLNFk1K21VMk5rQkNBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.25.0/Steamilae_0.25.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFNhbXdCVDVvV0xJWEhiWWFvTEpRWmIrSVVsUWxEZEtmYmtYMmV2Uis4UHRsTjRiSFVnYzh0Ni83NE9MMDVFcTFqZHJ6SXl4L2w3YWZvNVpSVkloV0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyNjkyCWZpbGU6U3RlYW1pbGFlXzAuMjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4xCmFORkJwcTYvSzgrckxkSmh5Zm1sLytZbWZvM0M0aG1kV1JlWUVLTFpQd3Q3anVmSG1xcTZ1MW9QSllaRUpVS3J6ekpYWEExc0lnMFpENWNrQmxCd0N3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.25.1/Steamilae_0.25.1_x64-setup.exe"
     }
   }
 }
