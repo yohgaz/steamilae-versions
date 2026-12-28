@@ -1,11 +1,11 @@
 {
-  "version": "0.28.1",
-  "notes": "Les étoiles d’un jeu ouvrent ta note, comme sur Mac et iPhone : points forts, points faibles et remarque, enregistrés au fil de la saisie.",
-  "pub_date": "2026-12-28T11:11:15Z",
+  "version": "0.28.2",
+  "notes": "Le jeu en cours est noté dans un petit fichier de ton PC, que tes autres applications peuvent lire pour l’afficher dans ton statut.",
+  "pub_date": "2026-12-28T13:22:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGZRaVFHOHpGM2tBT0lmVndPY0xoSTkvN2I4QmE4YmozV2NLeTlzalRwTUhjYjk1VlZJZjA4NHRRTjhWRFVZOGdML3lYYkd2MTEwbGQ5aEV6UlNwS0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU2MjcyCWZpbGU6U3RlYW1pbGFlXzAuMjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOC4xCjloNXJ0ei9vUnEwOFh0a2tGcUxhQmR1QVlkUk91am9mMUZDdkNhTU1UQjZGZ3NKQXZaaXl2SXRJZGY2U2w1akgreWRjRDFBZEU0MEZiR3M4bUFmN0NBPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.28.1/Steamilae_0.28.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGJXcHd0YUE1b0FvaVpRVkZYOHpWUEtTTUNLVThWQ1dUUVBZWFZBWWhjRjd0YWhtanhoYXBveUZRb1dEVlJnYmhyVkg1bGJJN3RrQjc2d0JEVW95cWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY0MTM0CWZpbGU6U3RlYW1pbGFlXzAuMjguMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOC4yCk1DbGthN1RUdUp1dWprZDNKU1I5K212S0pWdTRCTUMxYmgzaDFvZWttMkdqa0doc216U296WXJuVGZaajdTTHhEcnpZamt5a3lOM2oyZHprUXFZdEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.28.2/Steamilae_0.28.2_x64-setup.exe"
     }
   }
 }
