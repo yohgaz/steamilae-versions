@@ -1,11 +1,11 @@
 {
-  "version": "0.26.0",
-  "notes": "Xbox : pourcentage au Gamerscore (extensions entamées seulement), jeux lus chez Microsoft, et « Actualiser » ne relit que sa plateforme.",
-  "pub_date": "2026-12-26T22:58:49Z",
+  "version": "0.27.0",
+  "notes": "Nouvelle police, écrans d’Activité, Communauté et Guides avec de grandes images, moins de texte et une lecture plus confortable.",
+  "pub_date": "2026-12-28T09:26:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFlyZU9LenpZcXJWVmZFN2tXdFB2Y0dKdm54RUJVNFpUR3hRbndBVEtoQUJRY0Exb0xsS09mQ2d4WVBGVG5mV0NucE8rd0JYUXNxTTNhZG1YY2FaeWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI1OTI3CWZpbGU6U3RlYW1pbGFlXzAuMjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4wCnBObkJ1ZlY3S1lXanZNSmFkUUtVSFBORnRhdzRLRm1lb1lSWXJHaHpMVW9ScXlTdHd5bVBHMGJtMFBJMWQwUm53cUZkcGRMMWJUeit5WnVtQmRMMUF3PT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.26.0/Steamilae_0.26.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFg2eVVzR0VNSXA4aCtGTXdsWm9sNmkrc1FQcVRLZmlSOFdXekZsOGtEV3RTRWRxeFFrT1ZGRms5ZUlaZm9ESnYzbG5rTFlta1djZnVYcGlaVnFMVEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ5OTc1CWZpbGU6U3RlYW1pbGFlXzAuMjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4wCmIvaWhXdy9NQjFlZDBQNkhpQ2d2TVlHQnN5L2pCcjRWbk95eitEcDZuZkdYajdXNlFvaHErOW9zTGluTTdLbXdiOWRWdTVpOGZwQm5ZTkhYclpGT0RRPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.27.0/Steamilae_0.27.0_x64-setup.exe"
     }
   }
 }
