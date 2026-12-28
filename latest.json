@@ -1,11 +1,11 @@
 {
-  "version": "0.27.0",
-  "notes": "Nouvelle police, écrans d’Activité, Communauté et Guides avec de grandes images, moins de texte et une lecture plus confortable.",
-  "pub_date": "2026-12-28T09:26:17Z",
+  "version": "0.28.0",
+  "notes": "Tes plus, tes moins et tes étoiles peuvent vivre dans un dossier de notes, un fichier par jeu, lisible dans Obsidian.",
+  "pub_date": "2026-12-28T10:51:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeFg2eVVzR0VNSXA4aCtGTXdsWm9sNmkrc1FQcVRLZmlSOFdXekZsOGtEV3RTRWRxeFFrT1ZGRms5ZUlaZm9ESnYzbG5rTFlta1djZnVYcGlaVnFMVEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ5OTc1CWZpbGU6U3RlYW1pbGFlXzAuMjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4wCmIvaWhXdy9NQjFlZDBQNkhpQ2d2TVlHQnN5L2pCcjRWbk95eitEcDZuZkdYajdXNlFvaHErOW9zTGluTTdLbXdiOWRWdTVpOGZwQm5ZTkhYclpGT0RRPT0K",
-      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.27.0/Steamilae_0.27.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHR4ZEJhQVRyeGRNZTFienY3aENDVGY5SndMSzFhUi9IVy82L2RDVmhMM2cxdnh2bFNkSWR4cTBlRzcrTDhzejhhaFFxSWo1SExPZ1BLS09Sa1hPdkRLYU4zM3VLVWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU1MDY5CWZpbGU6U3RlYW1pbGFlXzAuMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOC4wCmgzUVNjd2N6U3U1ZlhmQmVUWEdhcTB3VlRKTEZaN1NCQ1JCd1M4OGtianZ3RHVFZmVac1dRTVNTRFNSYWljWmswK2xiWTdGT083eWF4WVVwMWVib0FnPT0K",
+      "url": "https://raw.githubusercontent.com/yohgaz/steamilae-versions/main/versions/0.28.0/Steamilae_0.28.0_x64-setup.exe"
     }
   }
 }
